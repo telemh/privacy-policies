@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Политика конфиденциальности | {{APP_NAME}}</title>
+  <meta name="robots" content="noindex">
+  <style>
+    :root { color-scheme: light; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f5f7fa; color: #263344; font: 16px/1.65 Arial, Helvetica, sans-serif; overflow-wrap: anywhere; }
+    main { max-width: 980px; margin: 32px auto; padding: 42px 52px; background: #fff; border: 1px solid #e2e7ed; border-radius: 12px; }
+    h1 { margin: 0 0 8px; font-size: 30px; line-height: 1.25; color: #162a40; }
+    .subtitle { margin: 0 0 24px; font-size: 17px; color: #56677a; }
+    .meta { padding: 17px 20px; margin-bottom: 32px; background: #f5f7fa; border-left: 3px solid #526d86; }
+    .meta p { margin: 4px 0; }
+    .draft { background: #fff8e7; border: 1px solid #e4d1a5; padding: 16px 20px; margin-bottom: 24px; border-radius: 6px; }
+    h2 { font-size: 22px; line-height: 1.35; margin: 30px 0 12px; color: #162a40; }
+    h3 { font-size: 18px; line-height: 1.4; margin: 20px 0 8px; color: #263344; }
+    p { margin: 0 0 12px; }
+    ul { margin: 0 0 16px; padding-left: 26px; }
+    li { padding-left: 3px; margin: 0 0 8px; }
+    a { color: #245b8c; text-decoration: underline; }
+    a:focus-visible { outline: 2px solid #245b8c; outline-offset: 3px; }
+    footer { border-top: 1px solid #e2e7ed; margin-top: 32px; padding-top: 16px; color: #56677a; font-size: 14px; }
+    @media (max-width: 650px) { main { margin: 0; padding: 24px 18px; border: 0; border-radius: 0; } h1 { font-size: 25px; } h2 { font-size: 20px; } }
+    @media print { body { background: #fff; } main { max-width: none; margin: 0; padding: 0; border: 0; } h2, h3 { break-after: avoid; } }
+  </style>
+  <!--
+    UNIVERSAL MOBILE APP PRIVACY POLICY TEMPLATE (RU)
+    Инструкция редактору (не является частью итоговой политики):
+    1. Заполните все {{...}} реальными проверенными сведениями о приложении,
+       разработчике, операторе данных, юрисдикциях и обработке данных.
+       Не оставляйте плейсхолдеры в опубликованной версии.
+    2. Проведите инвентаризацию фактических потоков данных для iOS и Android:
+       релизные сборки, SDK, серверы, веб-компоненты, аналитика, AI и интеграции.
+       В каждом применимом пункте назовите данные, источники, цели, получателей,
+       локальную обработку/передачу, сроки хранения и способ управления.
+       Удалите неприменимые категории или явно укажите отсутствие доступа/сбора,
+       если это подтверждено. Не используйте перечень как blanket consent.
+    3. Разделы data-optional адаптируйте или удалите; отметка optional
+       предназначена только редактору, а не означает факультативность требований закона.
+    4. Проверьте согласованность с Apple App Privacy, Google Play Data safety,
+       текстами системных разрешений и фактическим поведением всех сборок.
+       Системное разрешение само по себе не заменяет требуемого согласия.
+    5. Если доступна регистрация аккаунта, реализуйте удаление аккаунта и данных:
+       доступный путь в приложении и внешний ресурс для Google Play.
+       Не подменяйте удаление деактивацией. Проверьте все реальные URL.
+    6. Укажите применимые специальные нормы (например, GDPR, национальные
+       законы о персональных данных, детские данные и медицинская тайна).
+       Шаблон не является юридическим заключением или гарантией прохождения review.
+    7. Удалите блок .draft и этот комментарий, удалите robots noindex при
+       подготовке итоговой версии, если индексация желательна.
+       Разместите окончательный HTML на публичном HTTPS URL без авторизации,
+       географических ограничений и возможности редактирования посетителем.
+       Добавьте ссылку в приложение и карточки обоих магазинов.
+       Локализуйте текст для фактической аудитории.
+    Официальные материалы для проверки:
+    https://developer.apple.com/app-store/review/guidelines/ (5.1)
+    https://developer.apple.com/app-store/app-privacy-details/
+    https://support.google.com/googleplay/android-developer/answer/10144311
+    https://support.google.com/googleplay/android-developer/answer/10787469
+    https://support.google.com/googleplay/android-developer/answer/13327111
+    https://developer.android.com/develop/connectivity/bluetooth/bt-permissions
+  -->
+</head>
+<body>
+<main>
+  <h1>Политика конфиденциальности мобильного приложения {{APP_NAME}}</h1>
+  <p class="subtitle" lang="en">Privacy Policy for the {{APP_NAME}} mobile application</p>
+  <aside class="draft" aria-label="Примечание к шаблону">
+    <strong>Шаблон — не предназначен для публикации без адаптации.</strong>
+    <p>Заполните все поля в двойных фигурных скобках, оставьте только фактически используемые категории данных и проверьте сведения о приложении, SDK, хранении, передаче и удалении данных. Перед размещением окончательной политики удалите это уведомление.</p>
+  </aside>
+  <div class="meta">
+    <p><strong>Версия:</strong> {{POLICY_VERSION}}</p>
+    <p><strong>Дата публикации и вступления в силу:</strong> {{EFFECTIVE_DATE}}</p>
+    <p><strong>Приложение:</strong> {{APP_NAME}}</p>
+    <p><strong>Разработчик / издатель:</strong> {{STORE_DEVELOPER_NAME}}</p>
+    <p><strong>Оператор персональных данных:</strong> {{CONTROLLER_LEGAL_NAME}}</p>
+    <p><strong>Контакт по вопросам конфиденциальности:</strong> {{PRIVACY_EMAIL}}</p>
+  </div>
+
+  <section id="section-1">
+    <h2>1. Общие положения</h2>
+    <p>1.1. Настоящая Политика конфиденциальности (далее — Политика) описывает, каким образом мобильное приложение {{APP_NAME}} (далее — Приложение), его серверные компоненты и связанные с ним сервисы осуществляют доступ к данным пользователей, их получение, использование, хранение, передачу и удаление.</p>
+    <p>1.2. Приложение предназначено для {{APP_PURPOSE_AND_FEATURES}}. Политика применяется к версиям Приложения для iOS и Android, распространяемым в том числе через App Store и Google Play. Отличия в обработке данных на разных платформах: {{PLATFORM_SPECIFIC_DIFFERENCES_OR_NONE}}.</p>
+    <p>1.3. Политика носит информационный характер. Само по себе ознакомление с Политикой или установка Приложения не заменяет отдельного согласия на обработку данных в случаях, когда такое согласие требуется законодательством или правилами платформы.</p>
+    <p>1.4. Политика действует в отношении пользователей в следующих странах и регионах: {{SERVICE_JURISDICTIONS}}.</p>
+  </section>
+
+  <section id="section-2">
+    <h2>2. Сведения об операторе и разработчике</h2>
+    <p>2.1. Оператор персональных данных (контролёр, если применимо): {{CONTROLLER_LEGAL_NAME}}.</p>
+    <ul>
+      <li>Страна регистрации и регистрационные сведения: {{COUNTRY_AND_REGISTRATION_DETAILS}}.</li>
+      <li>Адрес: {{REGISTERED_ADDRESS}}.</li>
+      <li>Официальный сайт: <a href="{{COMPANY_WEBSITE_URL}}">{{COMPANY_WEBSITE_URL}}</a>.</li>
+      <li>Контакт по вопросам защиты данных: <a href="mailto:{{PRIVACY_EMAIL}}">{{PRIVACY_EMAIL}}</a>.</li>
+    </ul>
+    <p>2.2. Разработчик или издатель Приложения, указанный в магазинах: {{STORE_DEVELOPER_NAME}}. Распределение обязанностей между оператором, издателем и техническими обработчиками: {{ENTITY_ROLES_AND_RESPONSIBILITIES}}.</p>
+    <p>2.3. Контакт ответственного за защиту данных или представителя в соответствующей юрисдикции (если назначен): {{DPO_OR_REPRESENTATIVE_CONTACT_OR_NOT_APPLICABLE}}.</p>
+  </section>
+
+  <section id="section-3">
+    <h2>3. Какие данные обрабатываются</h2>
+    <p>3.1. Для каждой используемой категории ниже описываются фактический доступ, сбор, источники данных, цели, обработка на устройстве или передача за его пределы, получатели и сроки хранения. Данные, необходимые для работы конкретной функции, отделяются от необязательных.</p>
+    <!-- Заполните каждый используемый пункт, включая отсутствие сбора при локальной обработке.
+         Не публикуйте весь каталог без проверки. При необходимости добавьте недостающие категории. -->
+    <h3>3.2. Категории данных</h3>
+    <ul>
+      <li><strong>Учётная запись и контактные данные.</strong> {{ACCOUNT_IDENTITY_CONTACT_DATA_DETAILS_OR_NOT_COLLECTED}}</li>
+      <li><strong>Данные профиля и пользовательские настройки.</strong> {{PROFILE_DATA_DETAILS_OR_NOT_COLLECTED}}</li>
+      <li><strong>Пользовательский контент, переписка, обращения в поддержку.</strong> {{USER_CONTENT_MESSAGES_SUPPORT_DETAILS_OR_NOT_COLLECTED}}</li>
+      <li><strong>Фотографии, видео, аудио, файлы и документы.</strong> {{MEDIA_FILES_VOICE_DETAILS_OR_NOT_COLLECTED}}</li>
+      <li><strong>Контакты, календарь и другие данные устройства.</strong> {{CONTACTS_CALENDAR_DEVICE_DATA_DETAILS_OR_NOT_COLLECTED}}</li>
+      <li><strong>Данные о местоположении (Location Data).</strong> {{LOCATION_DATA_DETAILS_OR_NO_ACCESS}}. Уточнение о точной и приблизительной геолокации, источниках координат, фоновом доступе, маршрутах и передаче данных: {{LOCATION_PRECISION_SOURCE_BACKGROUND_TRANSFER_OR_NOT_APPLICABLE}}.</li>
+      <li><strong>Данные о здоровье, физической активности и фитнесе.</strong> {{HEALTH_FITNESS_DATA_DETAILS_OR_NOT_COLLECTED}}</li>
+      <li><strong>Финансовые данные, покупки и подписки.</strong> {{PAYMENTS_PURCHASES_DATA_DETAILS_OR_NOT_COLLECTED}}</li>
+      <li><strong>Технические сведения.</strong> {{DEVICE_OS_IP_IDENTIFIERS_LOGS_DETAILS_OR_NOT_COLLECTED}}</li>
+      <li><strong>Диагностика, сбои и использование функций.</strong> {{ANALYTICS_CRASH_USAGE_DATA_DETAILS_OR_NOT_COLLECTED}}</li>
+      <li><strong>Рекламные идентификаторы и данные для отслеживания.</strong> {{ADVERTISING_TRACKING_DATA_DETAILS_OR_NOT_COLLECTED}}</li>
+      <li><strong>Другие категории данных.</strong> {{OTHER_DATA_CATEGORIES_OR_NONE}}</li>
+    </ul>
+    <p>3.3. Обязательные данные и последствия их непредоставления: {{REQUIRED_DATA_AND_CONSEQUENCES}}. Необязательные данные и возможность использования Приложения без их предоставления: {{OPTIONAL_DATA_AND_ALTERNATIVES}}.</p>
+  </section>
+
+  <section id="section-4">
+    <h2>4. Источники данных и способы получения</h2>
+    <p>Данные могут поступать из следующих фактически используемых источников:</p>
+    <ul>
+      <li>Сведения, которые пользователь вводит или загружает: {{DIRECT_USER_INPUT_AND_UPLOADS_OR_NONE}}.</li>
+      <li>Данные, получаемые автоматически при работе Приложения: {{AUTOMATIC_COLLECTION_OR_NONE}}.</li>
+      <li>Данные, доступ к которым осуществляется через системные API и разрешения: {{OS_APIS_AND_PERMISSIONS_OR_NONE}}.</li>
+      <li>Данные из подключённых пользователем сервисов, устройств и аккаунтов: {{CONNECTED_SERVICES_AND_DEVICES_OR_NONE}}.</li>
+      <li>Данные из сторонних источников: {{OTHER_SOURCES_OR_NONE}}.</li>
+    </ul>
+    <p>Обработка исключительно на устройстве, передача на серверы, включая серверы сторонних поставщиков, и последующая синхронизация описаны применительно к каждой категории в разделах 3, 7 и 8.</p>
+  </section>
+
+  <section id="section-5">
+    <h2>5. Цели и правовые основания обработки</h2>
+    <p>5.1. Данные используются для следующих конкретных целей:</p>
+    <ul>
+      <li>Предоставление функций Приложения: {{CORE_FUNCTIONS_AND_DATA_USED}}.</li>
+      <li>Регистрация, вход, управление учётной записью: {{ACCOUNT_PURPOSES_OR_NOT_APPLICABLE}}.</li>
+      <li>Обработка обращений и предоставление поддержки: {{SUPPORT_PURPOSES_OR_NOT_APPLICABLE}}.</li>
+      <li>Обеспечение безопасности и предотвращение злоупотреблений: {{SECURITY_PURPOSES_AND_DATA}}.</li>
+      <li>Диагностика, аналитика и улучшение продукта: {{ANALYTICS_PURPOSES_OR_NOT_APPLICABLE}}.</li>
+      <li>Платежи, подписки и исполнение обязательств: {{BILLING_PURPOSES_OR_NOT_APPLICABLE}}.</li>
+      <li>Уведомления, маркетинговые сообщения и реклама: {{NOTIFICATIONS_MARKETING_ADS_PURPOSES_OR_NOT_APPLICABLE}}.</li>
+      <li>Иные цели: {{OTHER_SPECIFIC_PURPOSES_OR_NONE}}.</li>
+    </ul>
+    <p>5.2. Правовые основания для каждой цели с учётом применимого законодательства, включая специальные основания для чувствительных данных: {{PURPOSE_TO_LEGAL_BASIS_MAPPING}}.</p>
+    <p>5.3. Обработка ограничивается объёмом данных, необходимым для раскрытых целей. Использование данных для новой несовместимой цели требует выполнения применимых требований к уведомлению и согласию.</p>
+  </section>
+
+  <section id="section-6">
+    <h2>6. Разрешения устройства и доступы</h2>
+    <p>6.1. В зависимости от платформы и функций Приложение использует следующие разрешения. Для каждого фактически используемого разрешения указываются назначение, момент запроса, обрабатываемые данные, условия фонового доступа и последствия отказа.</p>
+    <ul>
+      <li><strong>Местоположение (Location, точное и приблизительное):</strong> {{LOCATION_PERMISSION_PURPOSE_AND_WHEN_OR_NOT_REQUESTED}}.</li>
+      <li><strong>Фоновая геолокация:</strong> {{BACKGROUND_LOCATION_PURPOSE_FREQUENCY_AND_CONTROLS_OR_NOT_USED}}.</li>
+      <li><strong>Bluetooth / Nearby devices:</strong> {{BLUETOOTH_PERMISSION_PURPOSE_OR_NOT_REQUESTED}}.</li>
+      <li><strong>Камера:</strong> {{CAMERA_PERMISSION_PURPOSE_OR_NOT_REQUESTED}}.</li>
+      <li><strong>Микрофон:</strong> {{MICROPHONE_PERMISSION_PURPOSE_OR_NOT_REQUESTED}}.</li>
+      <li><strong>Фото, видео и файлы:</strong> {{MEDIA_PERMISSION_PURPOSE_OR_NOT_REQUESTED}}.</li>
+      <li><strong>Контакты и календарь:</strong> {{CONTACTS_CALENDAR_PERMISSION_PURPOSE_OR_NOT_REQUESTED}}.</li>
+      <li><strong>Данные здоровья и активности:</strong> {{HEALTH_ACTIVITY_PERMISSION_PURPOSE_OR_NOT_REQUESTED}}.</li>
+      <li><strong>Уведомления:</strong> {{NOTIFICATION_PERMISSION_PURPOSE_OR_NOT_REQUESTED}}.</li>
+      <li><strong>Отслеживание (App Tracking Transparency на iOS):</strong> {{ATT_AND_TRACKING_PURPOSE_OR_NOT_USED}}.</li>
+      <li><strong>Другие разрешения:</strong> {{OTHER_PERMISSIONS_AND_PURPOSES_OR_NONE}}.</li>
+    </ul>
+    <!-- Если Location используется только для BLE на старых Android, допустимый
+         вариант при подтверждении разработчиками:
+         «На отдельных версиях Android разрешение Location необходимо для поиска
+         и подключения Bluetooth-устройств. Приложение не получает географические
+         координаты, не отслеживает перемещения, не хранит и не передаёт данные
+         геолокации в рамках этой функции».
+         Не используйте эту формулировку при наличии доступа к координатам,
+         GPS-маршрутов, фоновой геолокации или сбора Location сторонними SDK.
+         При необходимости опишите отдельно каждую цель и каждого получателя. -->
+    <p>6.2. До доступа к данным, требующим системного разрешения, Приложение запрашивает его установленным операционной системой способом. Если характер обработки не очевиден пользователю либо правила платформы требуют отдельного уведомления, информация о данных и целях предоставляется до запроса согласия или разрешения.</p>
+    <p>6.3. Разрешения можно изменить в настройках iOS или Android. Порядок отключения интеграций внутри Приложения: {{IN_APP_PERMISSION_AND_INTEGRATION_CONTROLS}}. Последствия отказа или отзыва по отдельным функциям: {{PERMISSION_DENIAL_EFFECTS}}.</p>
+  </section>
+
+  <section id="section-7">
+    <h2>7. Специальные категории и дополнительные способы обработки</h2>
+    <section data-optional="health">
+      <h3>7.1. Данные о здоровье и фитнесе</h3>
+      <p>{{HEALTH_FEATURES_AND_EXACT_DATA_TYPES_OR_NOT_USED}}. Источники, включая Apple Health / HealthKit, Health Connect и другие сервисы (только фактически используемые): {{HEALTH_DATA_SOURCES}}. Запрашиваемые права чтения и записи, цели, обработка на устройстве, серверное хранение, получатели, срок хранения и отзыв доступа: {{HEALTH_DATA_ACCESS_AND_LIFECYCLE}}.</p>
+      <p>Если используются данные здоровья, они обрабатываются с учётом применимых специальных требований и ограничений соответствующих API; использование таких данных для рекламы или иных запрещённых целей не допускается. {{HEALTH_SPECIFIC_DISCLOSURES_AND_LIMITATIONS}}.</p>
+    </section>
+    <section data-optional="ai">
+      <h3>7.2. Искусственный интеллект и автоматизированная обработка</h3>
+      <p>{{AI_FUNCTIONS_AND_DATA_OR_NOT_USED}}. Место выполнения, наименования поставщиков AI, передаваемые категории данных, цели передачи, использование для обучения моделей, сроки хранения и доступные пользователю настройки: {{AI_PROCESSING_PROVIDER_TRAINING_AND_CONTROLS}}.</p>
+      <p>Применение автоматизированных решений, имеющих юридические или аналогичные существенные последствия, и возможности пользователя запросить пересмотр: {{AUTOMATED_DECISIONS_OR_NONE}}.</p>
+    </section>
+    <section data-optional="payments">
+      <h3>7.3. Платежи и подписки</h3>
+      <p>{{PAYMENT_PROCESSORS_AND_ACTUAL_PAYMENT_DATA_FLOW_OR_NOT_USED}}. Укажите, получает ли оператор реквизиты платёжных средств или только сведения о статусе операции, идентификаторе покупки и подписке.</p>
+    </section>
+    <section data-optional="local">
+      <h3>7.4. Локальная обработка и биометрические функции</h3>
+      <p>{{LOCAL_DATA_AND_BIOMETRIC_PROCESSING_OR_NOT_USED}}. Отдельно укажите, получает ли Приложение биометрические шаблоны или только результат системной аутентификации, передаются ли данные за пределы устройства и как они удаляются.</p>
+    </section>
+  </section>
+
+  <section id="section-8">
+    <h2>8. Передача данных, сторонние сервисы и SDK</h2>
+    <p>8.1. Получатели данных, цели и категории передаваемых сведений:</p>
+    <ul>
+      <li>Хостинг, облачная инфраструктура и хранение: {{HOSTING_PROVIDERS_DATA_PURPOSE_REGION_OR_NONE}}.</li>
+      <li>Аналитика и отчёты о сбоях: {{ANALYTICS_SDK_PROVIDERS_DATA_PURPOSE_OR_NONE}}.</li>
+      <li>Авторизация, уведомления и коммуникации: {{AUTH_PUSH_COMMUNICATION_PROVIDERS_DATA_PURPOSE_OR_NONE}}.</li>
+      <li>Платежи и управление подписками: {{PAYMENT_PROVIDERS_DATA_PURPOSE_OR_NONE}}.</li>
+      <li>Другие интеграции, включая рекламные и AI-сервисы: {{OTHER_RECIPIENTS_DATA_PURPOSE_OR_NONE}}.</li>
+      <li>Получатели при пользовательском обмене данными: {{USER_DIRECTED_SHARING_OR_NONE}}.</li>
+    </ul>
+    <p>8.2. Для каждого получателя указываются наименование, роль, категории данных, назначение передачи и ссылка на его политику конфиденциальности, если применимо: {{RECIPIENTS_ROLES_AND_PRIVACY_URLS}}. Передача данных в рамках законных требований или реорганизации осуществляется в соответствии с применимыми правовыми ограничениями и порядком уведомления: {{LEGAL_DISCLOSURE_RULES}}.</p>
+    <p>8.3. Сторонние обработчики, получающие данные из Приложения, обязаны обеспечивать уровень защиты не ниже установленного настоящей Политикой и применимыми правилами платформ; используемые договорные, технические и организационные меры: {{THIRD_PARTY_EQUIVALENT_PROTECTION_MEASURES}}.</p>
+    <p>8.4. Практики продажи, рекламного использования, передачи для отслеживания и обмена данными: {{SALE_SHARING_ADS_TRACKING_DISCLOSURE}}. Продажа персональных и чувствительных данных, запрещённая правилами платформ, не допускается. Условия добровольной передачи данных пользователем раскрываются отдельно.</p>
+  </section>
+
+  <section id="section-9">
+    <h2>9. Хранение и трансграничная передача данных</h2>
+    <p>9.1. Места обработки и хранения данных: {{HOSTING_LOCATIONS_AND_COUNTRIES}}. Места обработки данных на устройстве и в сторонних системах: {{DEVICE_AND_THIRD_PARTY_STORAGE}}.</p>
+    <p>9.2. Трансграничная передача, страны-получатели, правовые основания и применяемые гарантии: {{CROSS_BORDER_TRANSFERS_AND_SAFEGUARDS_OR_NONE}}.</p>
+    <p>9.3. Если применимое законодательство требует локализации, специальных условий доступа или ограничений передачи данных, порядок их соблюдения: {{LOCALIZATION_AND_SECTOR_RULES_OR_NOT_APPLICABLE}}.</p>
+  </section>
+
+  <section id="section-10">
+    <h2>10. Сроки хранения и удаление данных</h2>
+    <p>10.1. Сроки хранения устанавливаются по категориям и целям обработки:</p>
+    <ul>
+      <li>Данные аккаунта и профиля: {{ACCOUNT_RETENTION_PERIOD_OR_CRITERIA}}.</li>
+      <li>Контент пользователя и обращения: {{CONTENT_AND_SUPPORT_RETENTION}}.</li>
+      <li>Технические журналы и аналитика: {{LOG_AND_ANALYTICS_RETENTION}}.</li>
+      <li>Геолокация, здоровье и иные чувствительные данные: {{SENSITIVE_DATA_RETENTION_OR_NOT_STORED}}.</li>
+      <li>Платёжные и юридически значимые документы: {{BILLING_LEGAL_RETENTION_OR_NOT_APPLICABLE}}.</li>
+      <li>Резервные копии: {{BACKUP_RETENTION_AND_PURGE_SCHEDULE}}.</li>
+    </ul>
+    <p>10.2. По окончании сроков хранения или при наличии основания для удаления данные удаляются либо необратимо обезличиваются в соответствии с применимым законодательством. Сроки исполнения и технический порядок: {{DELETION_TIMELINE_AND_PROCESS}}.</p>
+    <p>10.3. Категории данных, которые сохраняются после удаления аккаунта для исполнения законных обязанностей, обеспечения безопасности или иных допустимых целей, основания и сроки такого хранения: {{POST_DELETION_RETENTION_EXCEPTIONS_OR_NONE}}.</p>
+    <p>10.4. Порядок удаления данных у обработчиков и из резервных копий: {{PROCESSOR_AND_BACKUP_DELETION_PROCESS}}. Простое удаление Приложения с устройства не обязательно удаляет аккаунт или серверные данные.</p>
+  </section>
+
+  <section id="section-11">
+    <h2>11. Защита и безопасность данных</h2>
+    <p>11.1. Оператор применяет соразмерные рискам меры защиты данных. Фактически реализованные меры включают: {{SECURITY_MEASURES_IN_TRANSIT_AT_REST_ACCESS_CONTROL_LOGGING}}.</p>
+    <p>11.2. Порядок ограничения доступа сотрудников и поставщиков, управление доступом и защита учётных данных: {{ACCESS_AND_PROCESSOR_SECURITY_CONTROLS}}.</p>
+    <p>11.3. Порядок реагирования на инциденты и уведомления пользователей или уполномоченных органов, когда это предусмотрено законом: {{INCIDENT_RESPONSE_AND_NOTIFICATION_RULES}}.</p>
+    <p>11.4. Пользователям следует обеспечивать безопасность устройства и своих учётных данных. Ни один способ обработки или передачи данных не гарантирует абсолютной безопасности.</p>
+  </section>
+
+  <section id="section-12">
+    <h2>12. Права пользователя и отзыв согласия</h2>
+    <p>12.1. В соответствии с применимым законодательством пользователь вправе получать информацию об обработке своих данных, запрашивать доступ, исправление и удаление, ограничение обработки, переносимость данных, возражать против отдельных способов обработки и отзывать согласие, если оно является основанием обработки.</p>
+    <p>12.2. Для реализации прав доступны следующие способы: {{IN_APP_PRIVACY_CONTROLS_AND_REQUEST_METHODS}} и обращение по адресу <a href="mailto:{{PRIVACY_EMAIL}}">{{PRIVACY_EMAIL}}</a>. Отзыв согласия не влияет на правомерность обработки, осуществлённой до его отзыва.</p>
+    <p>12.3. Порядок проверки личности, сроки рассмотрения запросов и применимые ограничения: {{IDENTITY_VERIFICATION_RESPONSE_TIMES_AND_LIMITS}}.</p>
+    <p>12.4. Пользователь вправе обратиться в компетентный орган по защите персональных данных в предусмотренных законом случаях. Сведения о компетентном органе и способе обращения: {{SUPERVISORY_AUTHORITY_AND_CONTACT_OR_APPLICABLE_RULES}}.</p>
+  </section>
+
+  <section id="section-13">
+    <h2>13. Удаление учётной записи и связанных данных</h2>
+    <!-- При отсутствии регистрации перепишите этот раздел, явно указав, что
+         учётные записи не создаются, и опишите доступный способ удаления данных.
+         При наличии регистрации путь и внешний URL должны реально работать. -->
+    <p>13.1. Наличие и порядок создания учётной записи: {{ACCOUNT_CREATION_AVAILABILITY}}.</p>
+    <p>13.2. Если Приложение поддерживает создание учётной записи, пользователь может инициировать её удаление следующими способами:</p>
+    <ul>
+      <li>В Приложении: {{EXACT_IN_APP_ACCOUNT_DELETION_PATH}}.</li>
+      <li>Вне Приложения: <a href="{{ACCOUNT_DELETION_URL}}">{{ACCOUNT_DELETION_URL}}</a>.</li>
+    </ul>
+    <p>13.3. Порядок подтверждения запроса, сроки удаления учётной записи и связанных данных: {{ACCOUNT_DELETION_VERIFICATION_AND_TIMELINE}}. Исключения из удаления, связанные с обязательным или иным законным хранением, перечислены в разделе 10.</p>
+    <p>13.4. Для удаления отдельных данных без удаления аккаунта предусмотрен следующий порядок: {{PARTIAL_DATA_DELETION_METHOD_OR_LIMITATIONS}}.</p>
+    <p>13.5. Если имеются платные подписки, порядок их отмены и связь с удалением аккаунта: {{SUBSCRIPTION_CANCELLATION_INSTRUCTIONS_OR_NOT_APPLICABLE}}. Отмена подписки не заменяет удаление аккаунта, и наоборот.</p>
+  </section>
+
+  <section id="section-14">
+    <h2>14. Данные несовершеннолетних</h2>
+    <p>14.1. Целевая аудитория и возрастные ограничения Приложения: {{MINIMUM_AGE_AND_TARGET_AUDIENCE}}.</p>
+    <p>14.2. Если Приложение предназначено для несовершеннолетних или допускает их использование, порядок получения необходимого согласия законного представителя, ограничения сбора и передачи данных, применяемые меры защиты и способы реализации прав: {{CHILD_DATA_AND_PARENTAL_CONSENT_RULES_OR_NOT_APPLICABLE}}.</p>
+    <p>14.3. Если оператору стало известно о неправомерной обработке данных несовершеннолетнего, порядок рассмотрения обращения и удаления данных: {{CHILD_DATA_REMEDIATION_PROCESS}}. Обращения принимаются по адресу <a href="mailto:{{PRIVACY_EMAIL}}">{{PRIVACY_EMAIL}}</a>.</p>
+  </section>
+
+  <section id="section-15">
+    <h2>15. Изменение Политики</h2>
+    <p>15.1. Актуальная редакция размещается по адресу <a href="{{PRIVACY_POLICY_URL}}">{{PRIVACY_POLICY_URL}}</a> и доступна из Приложения.</p>
+    <p>15.2. При существенном изменении целей, категорий данных, получателей или порядка обработки оператор информирует пользователей следующим способом: {{POLICY_CHANGE_NOTICE_METHOD}}. Новое согласие запрашивается, если оно требуется применимым законодательством или правилами платформ.</p>
+    <p>15.3. Версия и дата вступления в силу указаны в начале документа. Предыдущие редакции доступны следующим способом, если предусмотрено: {{POLICY_ARCHIVE_OR_NOT_AVAILABLE}}.</p>
+  </section>
+
+  <section id="section-16">
+    <h2>16. Контактная информация</h2>
+    <p>Оператор персональных данных: {{CONTROLLER_LEGAL_NAME}}.</p>
+    <p>Адрес: {{REGISTERED_ADDRESS}}.</p>
+    <p>По вопросам конфиденциальности, доступа, исправления и удаления данных: <a href="mailto:{{PRIVACY_EMAIL}}">{{PRIVACY_EMAIL}}</a>.</p>
+    <p>Сайт: <a href="{{COMPANY_WEBSITE_URL}}">{{COMPANY_WEBSITE_URL}}</a>.</p>
+    <p>Пользовательское соглашение (если применяется): <a href="{{TERMS_URL}}">{{TERMS_URL}}</a>.</p>
+  </section>
+
+  <footer>
+    <p>Политика конфиденциальности {{APP_NAME}}. Версия {{POLICY_VERSION}} от {{EFFECTIVE_DATE}}.</p>
+  </footer>
+</main>
+</body>
+</html>
